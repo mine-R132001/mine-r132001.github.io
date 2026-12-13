@@ -1,0 +1,38 @@
+.table {
+    width: 45%;
+    text-align: center;
+    border-collapse: collapse;
+    border-spacing: 0;
+    color: #353535;
+}
+
+.table thead {
+    background: #d3e1e8;
+}
+
+th, td {
+    border: 3px solid #fff;
+    padding: 2px;
+    background: #efefef;
+}
+
+.table {
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-bottom-color: #ccc;
+}
+
+.table .date_table {
+    background-color: #203f5c;
+    color: #fff;
+}
+
+.table .pass_table {
+    background-color: #5eada0;
+    color: #fff;
+}
+
+.table .usage_table {
+    background-color: #b69529;
+    color: #fff;
+}
